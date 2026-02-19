@@ -41,8 +41,8 @@ class ValidationResult:
 
 def _event_type_to_handler_name(event_type: str) -> str:
     """Convert PascalCase event type to on_snake_case handler name."""
-    s = re.sub(r"([a-z0-9])([A-Z])", r"\\1_\\2", event_type)
-    snake = re.sub(r"([A-Z]+)([A-Z][a-z])", r"\\1_\\2", s).lower()
+    s = re.sub(r"([a-z0-9])([A-Z])", r"\1_\2", event_type)
+    snake = re.sub(r"([A-Z]+)([A-Z][a-z])", r"\1_\2", s).lower()
     return f"on_{snake}"
 
 
